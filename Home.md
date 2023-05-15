@@ -2,6 +2,8 @@ Welcome to the atrs-thymeleaf wiki!
 
 * Download user manual (for Japanese)
 
+    * [1.9.1.RELEASE](https://github.com/Macchinetta/atrs-thymeleaf/wiki/docs/1.9.1.RELEASE/ATRS-Doc.pdf)
+
     * [1.9.0.RELEASE](https://github.com/Macchinetta/atrs-thymeleaf/wiki/docs/1.9.0.RELEASE/ATRS-Doc.pdf)
 
     * [1.8.2.RELEASE](https://github.com/Macchinetta/atrs-thymeleaf/wiki/docs/1.8.2.RELEASE/ATRS-Doc.pdf)
